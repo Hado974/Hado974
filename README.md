@@ -1,7 +1,7 @@
 <div align="center">
   <h1>Yann Hado</h1>
   <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=500&height=50&lines=Machine+Learning+Engineer;AI+Product+Builder;MLOps+%26+Automation+Specialist" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=39D353&center=true&vCenter=true&width=500&height=50&lines=AI+Engineer;AI+Product+Builder;Machine+Learning;MLOps+%26+Automation" alt="Typing SVG" />
 </a>
 
   <p>
