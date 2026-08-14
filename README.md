@@ -63,11 +63,3 @@ I integrate machine learning models, MLOps pipelines, and low-code/no-code appli
 | **Road Safety ML Pipeline** | Machine Learning / MLOps | Python, Scikit-Learn, MLflow, FastAPI, Docker | End-to-end accident severity prediction, hyperparameter tuning, model tracking, API deployment. |
 | **Luxury Concierge App** | AI Product / No-Code | WeWeb, Xano, Make, AI Agents | Headless architecture for luxury villa management, ticketing system, integrated AI agent. |
 
----
-
-### 📊 GitHub Analytics
-
-<div align="center">
-  <img height="160em" src="https://github-readme-stats.vercel.app/api?username=Hado974&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true"/>
-  <img height="160em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hado974&layout=compact&theme=tokyonight&hide=html,css"/>
-</div>
