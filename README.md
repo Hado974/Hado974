@@ -17,7 +17,6 @@
 
 I integrate machine learning models, MLOps pipelines, and low-code/no-code application architectures. With 4 years of background in project management and coordination, I focus on delivering end-to-end, production-ready AI solutions for **HealthTech**, **GreenTech**, and **B2B SaaS**.
 
-- 🔭 **Currently:** Master’s candidate in Machine Learning Engineering (Liora x Sorbonne).
 - 🛠️ **Dual Skillset:** ML & Data Engineering + AI Product Building (Full-stack No-Code & Automation).
 - ⚙️ **Focus:** Data processing, MLOps (FastAPI, Docker, MLflow), and rapid application prototyping.
 
