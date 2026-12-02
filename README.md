@@ -7,7 +7,6 @@
   <p>
     <a href="https://www.linkedin.com/in/hado974/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
     <a href="mailto:hado974@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-    <img src="https://img.shields.io/badge/Location-Bayonne%2C%20France-0055A5?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location"/>
   </p>
 </div>
 
